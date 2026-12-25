@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal_portfolio</title>
+    <link rel="stylesheet" href="style.css">
+
+
+    <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "WHxcpB4L9kOfLaRCn",
+      });
+   })();
+</script>
+<script src="script.js"></script>
+
+
+</head>
+<body>
+    <div id="header">
+        <div class="container"></div>
+        <nav class="nav">
+            <img src="../assets/name_logo.png" alt="Name logo" class="logo">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#project">Project</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-text">
+            
+            <h1>Hi I'm <span>Hemanth,</span></h1>
+            <h2>aspiring full stack developer</h2>
+            <p>I'm an aspiring Full Stack Developer<br>passionate about building modern, responsive,<br> and user-friendly web applications.</p>
+        </div>
+        
+    </div>
+    <hr>
+    <div class="about" id="about">
+        <img src="../assets/about_img.png" alt="About Me">
+        <div class="about-content">
+            <h1 id="about-me">About Me</h1>
+            <div class="about-card">
+                <h2>Hemanth.K</h2>
+                <h2>Student at Sathyabama Institute of Science and Technology</h2>
+                <p>•Information Technology student at Sathyabama Institute of Science and Technology with a strong interest in web development, software development, and emerging technologies.</p>
+                <p>•Currently developing programming and technical skills in C, Python, HTML, CSS, and JavaScript through hands-on learning and projects.</p>
+                <p>•Interested in building user-friendly web applications that combine functionality with a positive user experience.</p>
+                <p>•Eager to collaborate on projects, gain practical experience, and grow as a developer.</p>
+                <p>•Currently learning Japanese and exploring Japanese language and culture, with an interest in global perspectives.</p>
+                <section class="contact" id="contact-details">
+                    <h2>Contact</h2>
+                    <div class="contact-list">
+                        <div class="contact-item">
+                            <img src="../assets/envelope-regular-full.svg" alt="">
+                            <span>Email: <a href="mailto:hemanthind.11@gmail.com">hemanthind.11@gmail.com</a></span>
+                        </div>
+                        <div class="contact-item">
+                            <img src="../assets/github-brands-solid-full.svg" alt="">
+                            <span>GitHub: <a href="https://github.com/Hemanth-coding" target="_blank">Hemanth-coding</a></span>
+                        </div>
+                        <div class="contact-item">
+                            <img src="../assets/linkedin-brands-solid-full.svg" alt="">
+                            <span>LinkedIn: <a href="https://www.linkedin.com/in/hemanth-k-266490425" target="_blank">www.linkedin.com/in/hemanth-k-266490425</a></span>
+                        </div>
+                    </div>
+                </section>
+            
+            </div>
+        </div>
+    </div>
+    <hr>
+
+    
+
+    <section class="projects" id="project">
+    <h2>My Projects</h2>
+
+    <div class="project-box">
+
+       
+        <div class="project-content">
+
+            <h3>Workout💪🏼Vault</h3>
+
+            <p>
+                A static, desktop‑only fitness website built with HTML, CSS, and JavaScript.
+The app provides a user‑friendly interface to browse 100+ exercises with detailed instructions, with a responsive design. It is offline‑friendly (no server or API dependency) and hosted on GitHub Pages. This project is part of my full‑stack learning journey, showcasing UI styling, form validation, and interactive navigation.
+            </p>
+
+            <h4>Technologies Used:</h4>
+
+            <div class="tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+
+            <a href="file:///C:/Users/91866/Desktop/workout_library/src/Main.html" class="project-btn">View Project</a>
+
+        </div>
+
+        
+        <div class="project-image">
+            <img src="../assets/WV_homepage.png" alt="Workout Vault project homepage">
+        </div>
+
+    </div>
+</section>
+
+<section class="projects">
+    <div class="project-box">
+        <div class="project-content">
+
+            <h3>Personal Portfolio</h3>
+
+            <p>
+               A responsive portfolio website which is build with the tech stack like HTML,CSS and Javascript.This portfolio includes Home,About Me,My contact and my project. 
+            </p>
+
+            <h4>Technologies Used:</h4>
+
+            <div class="tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+
+            <a href="" class="project-btn">View Project</a>
+
+        </div>
+
+        
+        <div class="project-image">
+            <img src="../assets/personal_portfolio_img.png" alt="Personal Portfolio project homepage">
+        </div>
+
+    </div>
+</section>
+<hr>
+
+<section class="contact-section" id="contact">
+    <div class="contact-container">
+        <div class="contact-heading">
+            <p class="contact-eyebrow">LET'S CONNECT</p>
+            <h1>Contact Me</h1>
+            <p>Have a question or an idea? Send me a message and let's talk.</p>
+        </div>
+
+        <div class="contact-form-card">
+            <div class="contact-form-intro">
+                <h2>I'd love to hear from you.</h2>
+                <p>Fill out the form and I’ll get back to you as soon as I can.</p>
+                <a href="mailto:hemanthind.11@gmail.com">hemanthind.11@gmail.com</a>
+            </div>
+
+            <form class="contact-form" onsubmit="sendmail(event)">
+                <div class="contact-fields">
+                    <div class="form-group">
+                        <label for="contact-name">Your name</label>
+                        <input id="contact-name" name="name" type="text" placeholder="Enter your name" autocomplete="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-email">Email ID</label>
+                        <input id="contact-email" name="email" type="email" placeholder="Enter your email address" autocomplete="email" required>
+                    </div>
+                    <div class="form-group form-group-wide">
+                        <label for="contact-phone">Phone number</label>
+                        <input id="contact-phone" name="phone" type="tel" placeholder="Enter your phone number" autocomplete="tel">
+                    </div>
+                    <div class="form-group form-group-wide">
+                        <label for="contact-message">Your message</label>
+                        <textarea id="contact-message" name="message" rows="6" placeholder="Tell me a little about what you'd like to discuss..." required></textarea>
+                    </div>
+                </div>
+                <button class="contact-submit" type="submit">Send message <span aria-hidden="true">→</span></button>
+            </form>
+        </div>
+    </div>
+</section>
+
+
+
+   
+    
+</body>
+</html>
